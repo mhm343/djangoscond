@@ -1,0 +1,2 @@
+# djangoscond
+second projrct
